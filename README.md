@@ -95,4 +95,12 @@ python3 scripts/dedupe_list.py list.csv --csv --output list.deduped.csv
 
 ---
 
+## 许可
+
+[MIT](LICENSE) © 2026 shaoyeaichangge
+
+可自由使用、修改、分发，包括商业用途，保留版权声明即可。
+
+---
+
 版本 v0.1.0 · 提交历史见 [Commits](https://github.com/shaoyeaichangge/xiaodou-skills/commits/master)
